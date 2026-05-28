@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tarea - Medidas</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Comic Sans MS', cursive; background: #fff9f0; color: #333; padding: 16px; font-size: 14px; }
+  h1 { text-align: center; font-size: 20px; color: #c44; margin-bottom: 4px; }
+  .subtitle { text-align: center; font-size: 12px; color: #888; margin-bottom: 18px; }
+
+  /* ESCALERAS */
+  .stairs-section { margin-bottom: 24px; }
+  .stairs-title { font-size: 15px; font-weight: bold; color: #555; margin-bottom: 8px; text-align: center; }
+  .stair-hint { font-size: 11px; color: #e06000; text-align: center; margin-bottom: 6px; }
+
+  .stairs-wrap {
+    position: relative;
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+
+  .stairs-svg { display: block; margin: 0 auto; }
+
+  /* EJERCICIOS */
+  .section-title { font-size: 16px; font-weight: bold; color: #c44; margin: 20px 0 8px; border-bottom: 2px dashed #c44; padding-bottom: 4px; }
+
+  .ejercicio { margin-bottom: 16px; background: #fff; border-radius: 10px; border: 1.5px solid #ddd; padding: 12px; }
+  .ej-num { font-weight: bold; color: #e06000; font-size: 13px; margin-bottom: 4px; }
+  .ej-texto { font-size: 12px; color: #444; margin-bottom: 8px; line-height: 1.4; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  th { background: #f7d9a8; color: #555; padding: 5px 4px; border: 1px solid #ddd; text-align: center; }
+  td { padding: 5px 4px; border: 1px solid #ddd; text-align: center; color: #333; min-height: 22px; }
+  tr:nth-child(even) td { background: #fffaf3; }
+
+  .answer { color: #c44; font-weight: bold; }
+
+  .hint-box { background: #fff3cd; border: 1px solid #ffc107; border-radius: 8px; padding: 8px; margin: 8px 0; font-size: 11px; color: #856404; }
+
+  .rule-box { background: #e8f4fd; border: 1px solid #90cdf4; border-radius: 8px; padding: 8px; margin-bottom: 12px; font-size: 12px; color: #2c5282; line-height: 1.5; }
+</style>
+</head>
+<body>
+
+<h1>📏 Medidas y Conversiones</h1>
+<p class="subtitle">Escaleras de unidades • Regla: ÷10 subiendo, ×10 bajando</p>
+
+<!-- ===== ESCALERA LONGITUD ===== -->
+<div class="stairs-section">
+  <div class="stairs-title">📏 Longitud</div>
+  <div class="stair-hint">⬆ SUBES → ÷10 &nbsp;|&nbsp; BAJAS ⬇ → ×10</div>
+  <div class="stairs-wrap">
+    <svg class="stairs-svg" width="340" height="230" viewBox="0 0 340 230">
+      <!-- escalones longitud: km hm dam m dm cm mm -->
+      <!-- cada escalón: 44px ancho, 28px alto, desplazado 44px a la derecha y 28px abajo -->
+      <rect x="0"   y="0"   width="44" height="28" rx="4" fill="#ffa07a" stroke="#e06000" stroke-width="1.2"/>
+      <text x="22"  y="18"  text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="11" fill="#7a2000" font-weight="bold">km</text>
+
+      <rect x="44"  y="28"  width="44" height="28" rx="4" fill="#ffb899" stroke="#e06000" stroke-width="1.2"/>
+      <text x="66"  y="46"  text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="11" fill="#7a2000" font-weight="bold">hm</text>
+
+      <rect x="88"  y="56"  width="44" height="28" rx="4" fill="#ffcfba" stroke="#e06000" stroke-width="1.2"/>
+      <text x="110" y="74"  text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="11" fill="#7a2000" font-weight="bold">dam</text>
+
+      <rect x="132" y="84"  width="44" height="28" rx="4" fill="#ffe8d6" stroke="#e06000" stroke-width="1.2"/>
+      <text x="154" y="102" text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="11" fill="#7a2000" font-weight="bold">m</text>
+
+      <rect x="176" y="112" width="44" height="28" rx="4" fill="#d0f0c0" stroke="#3a8a00" stroke-width="1.2"/>
+      <text x="198" y="130" text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="11" fill="#1a5a00" font-weight="bold">dm</text>
+
+      <rect x="220" y="140" width="44" height="28" rx="4" fill="#b0e0a0" stroke="#3a8a00" stroke-width="1.2"/>
+      <text x="242" y="158" text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="11" fill="#1a5a00" font-weight="bold">cm</text>
+
+      <rect x="264" y="168" width="44" height="28" rx="4" fill="#90d080" stroke="#3a8a00" stroke-width="1.2"/>
+      <text x="286" y="186" text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="11" fill="#1a5a00" font-weight="bold">mm</text>
+
+      <!-- flechas y ×10 entre escalones -->
+      <text x="170" y="222" text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="10" fill="#555">← ÷10 subir &nbsp;&nbsp; bajar ×10 →</text>
+
+      <!-- leyenda suelo -->
+      <line x1="0" y1="196" x2="308" y2="196" stroke="#ccc" stroke-width="1" stroke-dasharray="4,3"/>
+    </svg>
+  </div>
+</div>
+
+<!-- ===== ESCALERA MASA ===== -->
+<div class="stairs-section">
+  <div class="stairs-title">⚖️ Masa</div>
+  <div class="stair-hint">⬆ SUBES → ÷10 &nbsp;|&nbsp; BAJAS ⬇ → ×10</div>
+  <div class="stairs-wrap">
+    <svg class="stairs-svg" width="340" height="230" viewBox="0 0 340 230">
+      <rect x="0"   y="0"   width="44" height="28" rx="4" fill="#b0c4ff" stroke="#3050c0" stroke-width="1.2"/>
+      <text x="22"  y="18"  text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="11" fill="#102070" font-weight="bold">kg</text>
+
+      <rect x="44"  y="28"  width="44" height="28" rx="4" fill="#c0d0ff" stroke="#3050c0" stroke-width="1.2"/>
+      <text x="66"  y="46"  text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="11" fill="#102070" font-weight="bold">hg</text>
+
+      <rect x="88"  y="56"  width="44" height="28" rx="4" fill="#d0dcff" stroke="#3050c0" stroke-width="1.2"/>
+      <text x="110" y="74"  text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="11" fill="#102070" font-weight="bold">dag</text>
+
+      <rect x="132" y="84"  width="44" height="28" rx="4" fill="#e8eeff" stroke="#3050c0" stroke-width="1.2"/>
+      <text x="154" y="102" text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="11" fill="#102070" font-weight="bold">g</text>
+
+      <rect x="176" y="112" width="44" height="28" rx="4" fill="#ffeebb" stroke="#c08000" stroke-width="1.2"/>
+      <text x="198" y="130" text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="11" fill="#7a5000" font-weight="bold">dg</text>
+
+      <rect x="220" y="140" width="44" height="28" rx="4" fill="#ffd980" stroke="#c08000" stroke-width="1.2"/>
+      <text x="242" y="158" text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="11" fill="#7a5000" font-weight="bold">cg</text>
+
+      <rect x="264" y="168" width="44" height="28" rx="4" fill="#ffc040" stroke="#c08000" stroke-width="1.2"/>
+      <text x="286" y="186" text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="11" fill="#7a5000" font-weight="bold">mg</text>
+
+      <text x="170" y="222" text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="10" fill="#555">← ÷10 subir &nbsp;&nbsp; bajar ×10 →</text>
+      <line x1="0" y1="196" x2="308" y2="196" stroke="#ccc" stroke-width="1" stroke-dasharray="4,3"/>
+    </svg>
+  </div>
+</div>
+
+<!-- ===== ESCALERA CAPACIDAD ===== -->
+<div class="stairs-section">
+  <div class="stairs-title">🥛 Capacidad</div>
+  <div class="stair-hint">⬆ SUBES → ÷10 &nbsp;|&nbsp; BAJAS ⬇ → ×10</div>
+  <div class="stairs-wrap">
+    <svg class="stairs-svg" width="340" height="230" viewBox="0 0 340 230">
+      <rect x="0"   y="0"   width="44" height="28" rx="4" fill="#e0b0ff" stroke="#8020c0" stroke-width="1.2"/>
+      <text x="22"  y="18"  text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="11" fill="#500090" font-weight="bold">kl</text>
+
+      <rect x="44"  y="28"  width="44" height="28" rx="4" fill="#e8c0ff" stroke="#8020c0" stroke-width="1.2"/>
+      <text x="66"  y="46"  text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="11" fill="#500090" font-weight="bold">hl</text>
+
+      <rect x="88"  y="56"  width="44" height="28" rx="4" fill="#f0d0ff" stroke="#8020c0" stroke-width="1.2"/>
+      <text x="110" y="74"  text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="11" fill="#500090" font-weight="bold">dal</text>
+
+      <rect x="132" y="84"  width="44" height="28" rx="4" fill="#f8e8ff" stroke="#8020c0" stroke-width="1.2"/>
+      <text x="154" y="102" text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="11" fill="#500090" font-weight="bold">l</text>
+
+      <rect x="176" y="112" width="44" height="28" rx="4" fill="#ffe0f0" stroke="#c02080" stroke-width="1.2"/>
+      <text x="198" y="130" text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="11" fill="#900040" font-weight="bold">dl</text>
+
+      <rect x="220" y="140" width="44" height="28" rx="4" fill="#ffcce8" stroke="#c02080" stroke-width="1.2"/>
+      <text x="242" y="158" text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="11" fill="#900040" font-weight="bold">cl</text>
+
+      <rect x="264" y="168" width="44" height="28" rx="4" fill="#ffb8d8" stroke="#c02080" stroke-width="1.2"/>
+      <text x="286" y="186" text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="11" fill="#900040" font-weight="bold">ml</text>
+
+      <text x="170" y="222" text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="10" fill="#555">← ÷10 subir &nbsp;&nbsp; bajar ×10 →</text>
+      <line x1="0" y1="196" x2="308" y2="196" stroke="#ccc" stroke-width="1" stroke-dasharray="4,3"/>
+    </svg>
+  </div>
+</div>
+
+<!-- ===== REGLA RÁPIDA ===== -->
+<div class="rule-box">
+  💡 <strong>Truco:</strong> Cuenta los escalones entre las dos unidades.<br>
+  • Vas <strong>hacia abajo</strong> → multiplica por 10 por cada escalón<br>
+  • Vas <strong>hacia arriba</strong> → divide por 10 por cada escalón
+</div>
+
+<!-- ===== EJERCICIOS ===== -->
+<div class="section-title">📝 Ejercicios resueltos</div>
+
+<!-- Ej 10 -->
+<div class="ejercicio">
+  <div class="ej-num">10. Piscina</div>
+  <div class="ej-texto">10 m de largo, 5 m de ancho, 200 cm de profundidad. ¿Volumen?</div>
+  <div class="hint-box">⚠️ Primero paso los cm a metros: 200 cm = 2 m</div>
+  <table>
+    <tr><th>Dato</th><th>Operación</th><th>Resultado</th></tr>
+    <tr><td>200 cm → m</td><td>200 ÷ 100</td><td class="answer">2 m</td></tr>
+    <tr><td>Volumen</td><td>10 × 5 × 2</td><td class="answer">100 m³</td></tr>
+  </table>
+</div>
+
+<!-- Ej 11 -->
+<div class="ejercicio">
+  <div class="ej-num">11. Tarta de chocolate</div>
+  <div class="ej-texto">Por cada 0,5 kg de harina → 100 g de cacao. Tengo 10 hg de harina. ¿Cuánto cacao?</div>
+  <div class="hint-box">10 hg = 1 kg (subimos 1 escalón ÷10... espera: hg→kg = subir 1 = ÷10... 10÷10=1 kg ✓)</div>
+  <table>
+    <tr><th>Dato</th><th>Operación</th><th>Resultado</th></tr>
+    <tr><td>10 hg → kg</td><td>10 ÷ 10</td><td class="answer">1 kg</td></tr>
+    <tr><td>Proporción</td><td>0,5 kg → 100 g<br>1 kg → ?</td><td>×2</td></tr>
+    <tr><td>Cacao</td><td>100 × 2</td><td class="answer">200 g</td></tr>
+  </table>
+</div>
+
+<!-- Ej 12 -->
+<div class="ejercicio">
+  <div class="ej-num">12. 8,5 km → m</div>
+  <div class="ej-texto">km a m = bajar 3 escalones → ×10×10×10 = ×1000</div>
+  <table>
+    <tr><th>Dato</th><th>Operación</th><th>Resultado</th></tr>
+    <tr><td>8,5 km</td><td>8,5 × 1000</td><td class="answer">8.500 m</td></tr>
+  </table>
+</div>
+
+<!-- Ej 13 -->
+<div class="ejercicio">
+  <div class="ej-num">13. 250 g → kg</div>
+  <div class="ej-texto">g a kg = subir 3 escalones → ÷1000</div>
+  <table>
+    <tr><th>Dato</th><th>Operación</th><th>Resultado</th></tr>
+    <tr><td>250 g</td><td>250 ÷ 1000</td><td class="answer">0,25 kg</td></tr>
+  </table>
+</div>
+
+<!-- Ej 14 -->
+<div class="ejercicio">
+  <div class="ej-num">14. 2,30 ml → l</div>
+  <div class="ej-texto">ml a l = subir 3 escalones → ÷1000</div>
+  <table>
+    <tr><th>Dato</th><th>Operación</th><th>Resultado</th></tr>
+    <tr><td>2,30 ml</td><td>2,30 ÷ 1000</td><td class="answer">0,0023 l</td></tr>
+  </table>
+</div>
+
+<!-- Ej 15 -->
+<div class="ejercicio">
+  <div class="ej-num">15. 23 mm → m</div>
+  <div class="ej-texto">mm a m = subir 3 escalones → ÷1000</div>
+  <table>
+    <tr><th>Dato</th><th>Operación</th><th>Resultado</th></tr>
+    <tr><td>23 mm</td><td>23 ÷ 1000</td><td class="answer">0,023 m</td></tr>
+  </table>
+</div>
+
+<!-- Ej 16 -->
+<div class="ejercicio">
+  <div class="ej-num">16. 30 hl → l</div>
+  <div class="ej-texto">hl a l = bajar 2 escalones → ×100</div>
+  <table>
+    <tr><th>Dato</th><th>Operación</th><th>Resultado</th></tr>
+    <tr><td>30 hl</td><td>30 × 100</td><td class="answer">3.000 l</td></tr>
+  </table>
+</div>
+
+<!-- Ej 17 -->
+<div class="ejercicio">
+  <div class="ej-num">17. 15 km → dm</div>
+  <div class="ej-texto">km a dm = bajar 4 escalones → ×10.000</div>
+  <table>
+    <tr><th>Dato</th><th>Operación</th><th>Resultado</th></tr>
+    <tr><td>15 km</td><td>15 × 10.000</td><td class="answer">150.000 dm</td></tr>
+  </table>
+</div>
+
+<!-- Ej 18 -->
+<div class="ejercicio">
+  <div class="ej-num">18. 500 dl → l</div>
+  <div class="ej-texto">dl a l = subir 1 escalón → ÷10</div>
+  <table>
+    <tr><th>Dato</th><th>Operación</th><th>Resultado</th></tr>
+    <tr><td>500 dl</td><td>500 ÷ 10</td><td class="answer">50 l</td></tr>
+  </table>
+</div>
+
+</body>
+  </html>
